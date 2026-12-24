@@ -130,6 +130,13 @@ export const eventLineage: EventLineageEntry[] = [
   { eventId: "event.859b0b11-bd2b-4679-832e-dd4f09d1d3e5", names: ["我独自升级"] },
   { eventId: "event.42c07be9-ce0f-44aa-b6aa-518c7af46598", names: ["我独自决定"] },
   { eventId: "event.c518df12-c48e-4c5e-adfb-07fafc359823", names: ["赌徒：21点"] },
+  { eventId: "event.3852b4c2-8315-483e-aace-a57baf5f8075", names: ["属性叠属性：增益"] },
+  { eventId: "event.a9607818-bc00-42ca-a245-248355038126", names: ["属性叠属性：减益"] },
+  { eventId: "event.f5249f1b-155f-4dcf-918b-b0409823eeac", names: ["混沌：普通"] },
+  { eventId: "event.a3ad66df-4a1e-4943-8a55-13ce7b934743", names: ["混沌：质变"] },
+  { eventId: "event.ac538a97-fc6d-43f8-a071-0eac3306afda", names: ["混沌：金色传说"] },
+  { eventId: "event.d589f0aa-d3f6-4b0b-b937-61c951de80f3", names: ["潘多拉的魔盒"] },
+  { eventId: "event.5756aee2-0353-4beb-ad4c-4deb3f89e5d1", names: ["属性叠属性：机制"] },
 ];
 
 // Headings in an event section that name no single event.
